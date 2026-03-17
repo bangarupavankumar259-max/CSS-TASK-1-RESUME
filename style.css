@@ -1,0 +1,20 @@
+h5{
+    color: brown;
+    background-color: lightgray;
+
+}
+h1{
+    color: indigo;
+    background-color: white;
+}
+h6{
+    color: red;
+    background-color: lightblue;
+}
+h4{
+    color: orange;
+    background-color: orangered;
+}
+*{
+    background-color: orange;
+}
